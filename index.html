@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SHAWON SHOES | Premium Footwear</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Inter,sans-serif;
+    background:#080808;
+    color:#fff;
+}
+
+/* ================= WELCOME ================= */
+
+#welcome{
+    position:fixed;
+    inset:0;
+    z-index:99999;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+
+    background:
+    radial-gradient(circle at center,#252525 0%,#090909 55%,#000 100%);
+
+    transition:1s ease;
+}
+
+#welcome.hide{
+    opacity:0;
+    visibility:hidden;
+}
+
+.welcome-box{
+    animation:welcome .9s ease;
+}
+
+.welcome-shoe{
+    font-size:90px;
+    animation:float 2.5s ease-in-out infinite;
+}
+
+.welcome-small{
+    margin-top:20px;
+    color:#d4af37;
+    font-size:11px;
+    letter-spacing:6px;
+    font-weight:800;
+}
+
+.welcome-box h1{
+    margin-top:18px;
+    font-size:clamp(42px,8vw,82px);
+    letter-spacing:-5px;
+}
+
+.welcome-box h1 span{
+    color:#d4af37;
+}
+
+.welcome-box p{
+    color:#999;
+    margin:18px 0 30px;
+}
+
+.enter{
+    padding:15px 35px;
+    border:1px solid #d4af37;
+    background:#d4af37;
+    color:#111;
+    font-weight:800;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.enter:hover{
+    background:transparent;
+    color:#d4af37;
+}
+
+@keyframes welcome{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0) rotate(-4deg);
+    }
+
+    50%{
+        transform:translateY(-18px) rotate(4deg);
+    }
+}
+
+
+/* ================= NAVBAR ================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:5000;
+
+    background:#090909eF;
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid #242424;
+}
+
+.nav{
+    max-width:1250px;
+    height:76px;
+    margin:auto;
+    padding:0 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-size:23px;
+    font-weight:900;
+    letter-spacing:-1px;
+}
+
+.logo span{
+    color:#d4af37;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:#ddd;
+    text-decoration:none;
+    font-size:13px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#d4af37;
+}
+
+.cart-btn{
+    position:relative;
+
+    width:44px;
+    height:44px;
+
+    border:1px solid #333;
+    background:#111;
+    color:white;
+
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.cart-count{
+    position:absolute;
+    top:-5px;
+    right:-3px;
+
+    width:19px;
+    height:19px;
+
+    background:#d4af37;
+    color:#111;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:10px;
+    font-weight:900;
+}
+
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:690px;
+
+    background:
+    radial-gradient(circle at 75% 45%,#38301b 0%,transparent 28%),
+    linear-gradient(120deg,#050505,#111,#050505);
+}
+
+.hero-inner{
+    max-width:1250px;
+    min-height:690px;
+
+    margin:auto;
+    padding:70px 25px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:50px;
+}
+
+.hero-label{
+    color:#d4af37;
+    font-size:11px;
+    letter-spacing:5px;
+    font-weight:800;
+    margin-bottom:22px;
+}
+
+.hero h2{
+    font-size:clamp(55px,7vw,92px);
+    line-height:.9;
+    letter-spacing:-6px;
+}
+
+.hero h2 span{
+    color:#d4af37;
+}
+
+.hero p{
+    max-width:520px;
+    margin:28px 0;
+
+    color:#999;
+    line-height:1.8;
+}
+
+.buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.shop-btn{
+    padding:15px 30px;
+    background:#d4af37;
+    color:#111;
+    text-decoration:none;
+    font-weight:800;
+    border:1px solid #d4af37;
+    transition:.3s;
+}
+
+.shop-btn:hover{
+    background:transparent;
+    color:#d4af37;
+}
+
+.more-btn{
+    padding:15px 30px;
+    color:white;
+    border:1px solid #444;
+    text-decoration:none;
+}
+
+
+/* ================= HERO SHOE ================= */
+
+.hero-product{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.shoe-circle{
+    width:430px;
+    height:430px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle,#302a1a,#111 65%);
+
+    border:1px solid #4a4024;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    box-shadow:
+    0 0 80px #d4af3722;
+
+    animation:heroFloat 4s ease-in-out infinite;
+}
+
+.big-shoe{
+    font-size:170px;
+    filter:drop-shadow(0 25px 20px #000);
+}
+
+@keyframes heroFloat{
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+
+/* ================= SECTION ================= */
+
+.container{
+    max-width:1250px;
+    margin:auto;
+    padding:90px 25px;
+}
+
+.section-label{
+    color:#d4af37;
+    font-size:11px;
+    letter-spacing:4px;
+    font-weight:800;
+}
+
+.section-title{
+    margin-top:10px;
+    font-size:43px;
+    letter-spacing:-2px;
+}
+
+.section-text{
+    color:#888;
+    max-width:570px;
+    line-height:1.8;
+    margin-top:12px;
+}
+
+
+/* ================= CATEGORIES ================= */
+
+.categories{
+    margin-top:35px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.category{
+    height:260px;
+    padding:30px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+
+    border:1px solid #292929;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.category:before{
+    content:"";
+    position:absolute;
+    inset:0;
+
+    background:
+    radial-gradient(circle at 80% 20%,#d4af3733,transparent 35%);
+}
+
+.category:hover{
+    transform:translateY(-10px);
+    border-color:#d4af37;
+}
+
+.category-icon{
+    position:relative;
+    font-size:65px;
+    margin-bottom:auto;
+}
+
+.category h3{
+    position:relative;
+    font-size:26px;
+}
+
+.category p{
+    position:relative;
+    color:#999;
+    margin-top:7px;
+}
+
+
+/* ================= PRODUCTS ================= */
+
+.shop-tools{
+    display:flex;
+    gap:10px;
+    margin:35px 0 25px;
+}
+
+.search{
+    flex:1;
+
+    padding:15px 18px;
+
+    background:#111;
+    color:white;
+
+    border:1px solid #292929;
+    outline:none;
+}
+
+.search:focus{
+    border-color:#d4af37;
+}
+
+.filter{
+    padding:15px 20px;
+
+    background:#111;
+    color:white;
+
+    border:1px solid #292929;
+
+    outline:none;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.product{
+    background:#111;
+    border:1px solid #222;
+
+    transition:.4s;
+}
+
+.product:hover{
+    transform:translateY(-8px);
+    border-color:#4d4225;
+    box-shadow:0 20px 50px #000;
+}
+
+.product-image{
+    height:280px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle,#252525,#101010);
+
+    position:relative;
+}
+
+.product-image .shoe{
+    font-size:110px;
+    transition:.4s;
+}
+
+.product:hover .shoe{
+    transform:scale(1.12) rotate(-4deg);
+}
+
+.badge{
+    position:absolute;
+    left:14px;
+    top:14px;
+
+    padding:7px 10px;
+
+    background:#d4af37;
+    color:#111;
+
+    font-size:9px;
+    font-weight:900;
+}
+
+.heart{
+    position:absolute;
+    right:14px;
+    top:14px;
+
+    width:35px;
+    height:35px;
+
+    border:1px solid #333;
+    background:#111;
+    color:white;
+
+    border-radius:50%;
+    cursor:pointer;
+}
+
+.product-info{
+    padding:20px;
+}
+
+.type{
+    color:#777;
+    font-size:9px;
+    letter-spacing:3px;
+}
+
+.product h3{
+    margin:8px 0;
+    font-size:17px;
+}
+
+.stars{
+    color:#d4af37;
+    font-size:12px;
+}
+
+.price{
+    margin:13px 0;
+
+    font-size:21px;
+    font-weight:900;
+}
+
+.old{
+    color:#666;
+    font-size:12px;
+    text-decoration:line-through;
+    margin-left:5px;
+}
+
+.add{
+    width:100%;
+    padding:13px;
+
+    background:#d4af37;
+    color:#111;
+
+    border:0;
+    font-weight:900;
+
+    cursor:pointer;
+    transition:.3s;
+}
+
+.add:hover{
+    background:#fff;
+}
+
+
+/* ================= FEATURES ================= */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+
+    border-top:1px solid #252525;
+    border-bottom:1px solid #252525;
+}
+
+.feature{
+    padding:35px 20px;
+    text-align:center;
+    border-right:1px solid #252525;
+}
+
+.feature:last-child{
+    border:0;
+}
+
+.feature-icon{
+    font-size:30px;
+    margin-bottom:12px;
+}
+
+.feature h4{
+    margin-bottom:7px;
+}
+
+.feature p{
+    color:#777;
+    font-size:12px;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#050505;
+    border-top:1px solid #222;
+}
+
+.footer{
+    max-width:1250px;
+    margin:auto;
+
+    padding:70px 25px;
+
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-logo{
+    font-size:24px;
+    font-weight:900;
+    margin-bottom:15px;
+}
+
+.footer-logo span{
+    color:#d4af37;
+}
+
+.footer p{
+    color:#777;
+    font-size:13px;
+    line-height:2;
+}
+
+.footer h4{
+    margin-bottom:15px;
+}
+
+.copyright{
+    border-top:1px solid #1c1c1c;
+    padding:20px;
+    text-align:center;
+    color:#555;
+    font-size:11px;
+}
+
+
+/* ================= CART ================= */
+
+#cart{
+    position:fixed;
+    top:0;
+    right:-430px;
+
+    width:420px;
+    max-width:100%;
+    height:100vh;
+
+    z-index:8000;
+
+    background:#111;
+
+    border-left:1px solid #333;
+
+    padding:25px;
+
+    transition:.4s;
+
+    overflow:auto;
+}
+
+#cart.open{
+    right:0;
+}
+
+.cart-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding-bottom:20px;
+    border-bottom:1px solid #292929;
+}
+
+.close{
+    width:35px;
+    height:35px;
+
+    background:#222;
+    color:white;
+
+    border:0;
+    cursor:pointer;
+}
+
+.cart-item{
+    padding:18px 0;
+    border-bottom:1px solid #292929;
+}
+
+.cart-line{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.cart-item small{
+    color:#777;
+}
+
+.quantity{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    margin-top:12px;
+}
+
+.quantity button{
+    width:28px;
+    height:28px;
+
+    background:#222;
+    color:white;
+
+    border:1px solid #333;
+    cursor:pointer;
+}
+
+.cart-total{
+    margin-top:25px;
+    font-size:23px;
+    font-weight:900;
+}
+
+.checkout{
+    width:100%;
+    margin-top:20px;
+    padding:15px;
+
+    border:0;
+    background:#d4af37;
+    color:#111;
+
+    font-weight:900;
+    cursor:pointer;
+}
+
+
+/* ================= MODAL ================= */
+
+#modal{
+    position:fixed;
+    inset:0;
+
+    background:#000d;
+
+    z-index:9000;
+
+    display:none;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+#modal.show{
+    display:flex;
+}
+
+.modal-box{
+    width:500px;
+    max-width:100%;
+
+    padding:30px;
+
+    background:#111;
+    border:1px solid #333;
+}
+
+.modal-box input,
+.modal-box textarea,
+.modal-box select{
+
+    width:100%;
+
+    padding:14px;
+    margin-bottom:12px;
+
+    background:#080808;
+    color:white;
+
+    border:1px solid #333;
+    outline:none;
+}
+
+.place{
+    width:100%;
+
+    padding:15px;
+
+    border:0;
+
+    background:#d4af37;
+    color:#111;
+
+    font-weight:900;
+    cursor:pointer;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media(max-width:1000px){
+
+    .hero-inner{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    .hero p{
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+
+    .hero-product{
+        display:none;
+    }
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:700px){
+
+    .nav-links{
+        display:none;
+    }
+
+    .categories{
+        grid-template-columns:1fr;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .features{
+        grid-template-columns:1fr;
+    }
+
+    .feature{
+        border-right:0;
+        border-bottom:1px solid #252525;
+    }
+
+    .footer{
+        grid-template-columns:1fr;
+    }
+
+    .hero h2{
+        font-size:55px;
+    }
+
+    .shop-tools{
+        flex-direction:column;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+
+<!-- ================= WELCOME ================= -->
+
+<div id="welcome">
+
+    <div class="welcome-box">
+
+        <div class="welcome-shoe">👟</div>
+
+        <div class="welcome-small">
+            PREMIUM FOOTWEAR
+        </div>
+
+        <h1>
+            WELCOME TO
+            <span>SHAWON SHOES</span>
+        </h1>
+
+        <p>
+            Step into style. Walk with confidence.
+        </p>
+
+        <button class="enter" onclick="enterStore()">
+            ENTER STORE
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= NAV ================= -->
+
+<header>
+
+<nav class="nav">
+
+    <div class="logo">
+        SHAWON <span>SHOES</span>
+    </div>
+
+    <ul class="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#categories">Categories</a></li>
+
+        <li><a href="#shop">Shop</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+    </ul>
+
+    <button class="cart-btn" onclick="openCart()">
+
+        🛒
+
+        <span class="cart-count" id="cartCount">
+            0
+        </span>
+
+    </button>
+
+</nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-inner">
+
+    <div>
+
+        <div class="hero-label">
+            SHAWON SHOES — NEW COLLECTION
+        </div>
+
+        <h2>
+            WALK<br>
+            YOUR<br>
+            <span>STYLE.</span>
+        </h2>
+
+        <p>
+            Premium footwear crafted for modern
+            style, everyday comfort and confident
+            steps.
+        </p>
+
+        <div class="buttons">
+
+            <a class="shop-btn" href="#shop">
+                SHOP COLLECTION
+            </a>
+
+            <a class="more-btn" href="#categories">
+                EXPLORE
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-product">
+
+        <div class="shoe-circle">
+
+            <div class="big-shoe">
+                👟
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ================= CATEGORY ================= -->
+
+<section id="categories">
+
+<div class="container">
+
+    <div class="section-label">
+        EXPLORE
+    </div>
+
+    <h2 class="section-title">
+        Shop By Category
+    </h2>
+
+    <p class="section-text">
+        Find the perfect footwear for every moment.
+    </p>
+
+
+    <div class="categories">
+
+        <div class="category"
+        onclick="filterProducts('sneaker')">
+
+            <div class="category-icon">
+                👟
+            </div>
+
+            <h3>Sneakers</h3>
+
+            <p>
+                Modern everyday sneakers
+            </p>
+
+        </div>
+
+
+        <div class="category"
+        onclick="filterProducts('formal')">
+
+            <div class="category-icon">
+                👞
+            </div>
+
+            <h3>Formal</h3>
+
+            <p>
+                Premium classic footwear
+            </p>
+
+        </div>
+
+
+        <div class="category"
+        onclick="filterProducts('all')">
+
+            <div class="category-icon">
+                ✨
+            </div>
+
+            <h3>All Collection</h3>
+
+            <p>
+                Explore everything
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ================= SHOP ================= -->
+
+<section id="shop">
+
+<div class="container">
+
+    <div class="section-label">
+        PREMIUM COLLECTION
+    </div>
+
+    <h2 class="section-title">
+        Featured Shoes
+    </h2>
+
+
+    <div class="shop-tools">
+
+        <input
+            class="search"
+            id="search"
+            placeholder="Search your shoes..."
+            oninput="searchProducts()"
+        >
+
+        <select
+            class="filter"
+            id="filter"
+            onchange="filterProducts(this.value)"
+        >
+
+            <option value="all">
+                All Products
+            </option>
+
+            <option value="sneaker">
+                Sneakers
+            </option>
+
+            <option value="formal">
+                Formal
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div class="products" id="products">
+
+
+        <!-- PRODUCT 1 -->
+
+        <article class="product"
+        data-category="sneaker"
+        data-name="Shawon Air Max">
+
+            <div class="product-image">
+
+                <span class="badge">
+                    BEST SELLER
+                </span>
+
+                <button class="heart"
+                onclick="this.innerText='♥'">
+                    ♡
+                </button>
+
+                <div class="shoe">
+                    👟
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="type">
+                    SNEAKER
+                </div>
+
+                <h3>
+                    Shawon Air Max
+                </h3>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="price">
+                    ৳2,490
+                    <span class="old">
+                        ৳2,900
+                    </span>
+                </div>
+
+                <button class="add"
+                onclick="addToCart('Shawon Air Max',2490)">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 2 -->
+
+        <article class="product"
+        data-category="sneaker"
+        data-name="Shawon Street Pro">
+
+            <div class="product-image">
+
+                <span class="badge">
+                    NEW
+                </span>
+
+                <button class="heart"
+                onclick="this.innerText='♥'">
+                    ♡
+                </button>
+
+                <div class="shoe">
+                    👟
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="type">
+                    SNEAKER
+                </div>
+
+                <h3>
+                    Shawon Street Pro
+                </h3>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="price">
+                    ৳2,750
+                </div>
+
+                <button class="add"
+                onclick="addToCart('Shawon Street Pro',2750)">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 3 -->
+
+        <article class="product"
+        data-category="formal"
+        data-name="Shawon Classic Black">
+
+            <div class="product-image">
+
+                <span class="badge">
+                    PREMIUM
+                </span>
+
+                <button class="heart"
+                onclick="this.innerText='♥'">
+                    ♡
+                </button>
+
+                <div class="shoe">
+                    👞
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="type">
+                    FORMAL
+                </div>
+
+                <h3>
+                    Shawon Classic Black
+                </h3>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="price">
+                    ৳3,200
+                    <span class="old">
+                        ৳3,600
+                    </span>
+                </div>
+
+                <button class="add"
+                onclick="addToCart('Shawon Classic Black',3200)">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 4 -->
+
+        <article class="product"
+        data-category="formal"
+        data-name="Shawon Executive">
+
+            <div class="product-image">
+
+                <button class="heart"
+                onclick="this.innerText='♥'">
+                    ♡
+                </button>
+
+                <div class="shoe">
+                    👞
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="type">
+                    FORMAL
+                </div>
+
+                <h3>
+                    Shawon Executive
+                </h3>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="price">
+                    ৳3,450
+                </div>
+
+                <button class="add"
+                onclick="addToCart('Shawon Executive',3450)">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 5 -->
+
+        <article class="product"
+        data-category="sneaker"
+        data-name="Shawon Urban White">
+
+            <div class="product-image">
+
+                <span class="badge">
+                    SALE
+                </span>
+
+                <button class="heart"
+                onclick="this.innerText='♥'">
+                    ♡
+                </button>
+
+                <div class="shoe">
+                    👟
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="type">
+                    SNEAKER
+                </div>
+
+                <h3>
+                    Shawon Urban White
+                </h3>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="price">
+                    ৳2,250
+                    <span class="old">
+                        ৳2,700
+                    </span>
+                </div>
+
+                <button class="add"
+                onclick="addToCart('Shawon Urban White',2250)">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PRODUCT 6 -->
+
+        <article class="product"
+        data-category="formal"
+        data-name="Shawon Luxury Loafer">
+
+            <div class="product-image">
+
+                <span class="badge">
+                    LIMITED
+                </span>
+
+                <button class="heart"
+                onclick="this.innerText='♥'">
+                    ♡
+                </button>
+
+                <div class="shoe">
+                    👞
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="type">
+                    LOAFER
+                </div>
+
+                <h3>
+                    Shawon Luxury Loafer
+                </h3>
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <div class="price">
+                    ৳3,850
+                </div>
+
+                <button class="add"
+                onclick="addToCart('Shawon Luxury Loafer',3850)">
+                    ADD TO CART
+                </button>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section>
+
+<div class="container">
+
+<div class="features">
+
+    <div class="feature">
+        <div class="feature-icon">🚚</div>
+        <h4>Fast Delivery</h4>
+        <p>Delivery across Bangladesh</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">🔒</div>
+        <h4>Secure Shopping</h4>
+        <p>Safe online ordering</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">↩️</div>
+        <h4>Easy Returns</h4>
+        <p>Simple return policy</p>
+    </div>
+
+    <div class="feature">
+        <div class="feature-icon">⭐</div>
+        <h4>Premium Quality</h4>
+        <p>Quality footwear</p>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer id="contact">
+
+<div class="footer">
+
+    <div>
+
+        <div class="footer-logo">
+            SHAWON <span>SHOES</span>
+        </div>
+
+        <p>
+            Premium footwear for people who
+            want to walk with confidence and style.
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h4>
+            Quick Links
+        </h4>
+
+        <p>Home</p>
+        <p>Shop</p>
+        <p>Sneakers</p>
+        <p>Formal Shoes</p>
+
+    </div>
+
+
+    <div>
+
+        <h4>
+            Contact
+        </h4>
+
+        <p>📞 +880 1XXXXXXXXX</p>
+        <p>📧 shawonshoes@gmail.com</p>
+        <p>📍 Bangladesh</p>
+
+    </div>
+
+</div>
+
+
+<div class="copyright">
+    © 2026 SHAWON SHOES — All Rights Reserved.
+</div>
+
+</footer>
+
+
+<!-- ================= CART ================= -->
+
+<div id="cart">
+
+    <div class="cart-head">
+
+        <h2>🛒 Your Cart</h2>
+
+        <button class="close"
+        onclick="closeCart()">
+            ✕
+        </button>
+
+    </div>
+
+    <div id="cartItems">
+
+        <p style="color:#777;margin-top:25px">
+            Your cart is empty.
+        </p>
+
+    </div>
+
+    <div class="cart-total">
+        Total: ৳<span id="cartTotal">0</span>
+    </div>
+
+    <button class="checkout"
+    onclick="openCheckout()">
+        CHECKOUT
+    </button>
+
+</div>
+
+
+<!-- ================= CHECKOUT ================= -->
+
+<div id="modal">
+
+<div class="modal-box">
+
+    <h2 style="margin-bottom:20px">
+        Complete Your Order
+    </h2>
+
+    <input
+        id="name"
+        placeholder="Your Full Name"
+    >
+
+    <input
+        id="phone"
+        placeholder="Phone Number"
+    >
+
+    <textarea
+        id="address"
+        placeholder="Delivery Address"
+    ></textarea>
+
+    <select id="payment">
+
+        <option value="">
+            Payment Method
+        </option>
+
+        <option>
+            Cash on Delivery
+        </option>
+
+        <option>
+            bKash
+        </option>
+
+        <option>
+            Nagad
+        </option>
+
+    </select>
+
+    <button class="place"
+    onclick="placeOrder()">
+        PLACE ORDER
+    </button>
+
+    <button
+    onclick="closeCheckout()"
+    style="
+    width:100%;
+    margin-top:10px;
+    padding:13px;
+    background:#222;
+    color:white;
+    border:0;
+    cursor:pointer;">
+        CANCEL
+    </button>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* WELCOME */
+
+function enterStore(){
+
+    document
+    .getElementById("welcome")
+    .classList.add("hide");
+
+}
+
+
+/* CART */
+
+let cart=[];
+
+function addToCart(name,price){
+
+    let item=cart.find(
+        x=>x.name===name
+    );
+
+    if(item){
+
+        item.quantity++;
+
+    }else{
+
+        cart.push({
+            name:name,
+            price:price,
+            quantity:1
+        });
+
+    }
+
+    updateCart();
+    openCart();
+
+}
+
+
+function updateCart(){
+
+    let box=
+    document.getElementById("cartItems");
+
+    let total=
+    document.getElementById("cartTotal");
+
+    let count=
+    document.getElementById("cartCount");
+
+    box.innerHTML="";
+
+    let sum=0;
+    let items=0;
+
+
+    if(cart.length===0){
+
+        box.innerHTML=
+        `<p style="color:#777;margin-top:25px">
+        Your cart is empty.
+        </p>`;
+
+    }
+
+
+    cart.forEach((item,index)=>{
+
+        sum += item.price*item.quantity;
+        items += item.quantity;
+
+        box.innerHTML += `
+
+        <div class="cart-item">
+
+            <div class="cart-line">
+
+                <div>
+
+                    <strong>
+                        ${item.name}
+                    </strong>
+
+                    <br>
+
+                    <small>
+                        ৳${item.price}
+                    </small>
+
+                </div>
+
+                <strong>
+                    ৳${item.price*item.quantity}
+                </strong>
+
+            </div>
+
+            <div class="quantity">
+
+                <button onclick="changeQty(${index},-1)">
+                    −
+                </button>
+
+                <span>
+                    ${item.quantity}
+                </span>
+
+                <button onclick="changeQty(${index},1)">
+                    +
+                </button>
+
+            </div>
+
+        </div>
+
+        `;
+
+    });
+
+
+    total.textContent=sum;
+    count.textContent=items;
+
+}
+
+
+function changeQty(index,value){
+
+    cart[index].quantity += value;
+
+    if(cart[index].quantity<=0){
+        cart.splice(index,1);
+    }
+
+    updateCart();
+
+}
+
+
+function openCart(){
+
+    document
+    .getElementById("cart")
+    .classList.add("open");
+
+}
+
+
+function closeCart(){
+
+    document
+    .getElementById("cart")
+    .classList.remove("open");
+
+}
+
+
+/* FILTER */
+
+function filterProducts(category){
+
+    document
+    .getElementById("filter")
+    .value=category;
+
+    document
+    .querySelectorAll(".product")
+    .forEach(product=>{
+
+        if(
+            category==="all" ||
+            product.dataset.category===category
+        ){
+
+            product.style.display="block";
+
+        }else{
+
+            product.style.display="none";
+
+        }
+
+    });
+
+    document
+    .getElementById("shop")
+    .scrollIntoView({
+        behavior:"smooth"
+    });
+
+}
+
+
+/* SEARCH */
+
+function searchProducts(){
+
+    let search=
+    document
+    .getElementById("search")
+    .value
+    .toLowerCase();
+
+    document
+    .querySelectorAll(".product")
+    .forEach(product=>{
+
+        let name=
+        product.dataset.name.toLowerCase();
+
+        product.style.display=
+        name.includes(search)
+        ? "block"
+        : "none";
+
+    });
+
+}
+
+
+/* CHECKOUT */
+
+function openCheckout(){
+
+    if(cart.length===0){
+
+        alert("Your cart is empty!");
+        return;
+
+    }
+
+    document
+    .getElementById("modal")
+    .classList.add("show");
+
+}
+
+
+function closeCheckout(){
+
+    document
+    .getElementById("modal")
+    .classList.remove("show");
+
+}
+
+
+function placeOrder(){
+
+    let name=
+    document.getElementById("name").value;
+
+    let phone=
+    document.getElementById("phone").value;
+
+    let address=
+    document.getElementById("address").value;
+
+    let payment=
+    document.getElementById("payment").value;
+
+
+    if(!name || !phone || !address || !payment){
+
+        alert(
+            "Please complete all information."
+        );
+
+        return;
+
+    }
+
+
+    alert(
+        "🎉 Order placed successfully!\n\n" +
+        "Thank you, "+name+"!\n" +
+        "SHAWON SHOES"
+    );
+
+
+    cart=[];
+
+    updateCart();
+    closeCheckout();
+    closeCart();
+
+}
+
+</script>
+
+</body>
+</html>
